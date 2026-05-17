@@ -227,13 +227,66 @@ footer{background:var(--navy);padding:48px 40px 32px;color:#94a3b8;}
 .fi.vis{opacity:1;transform:translateY(0);}
 
 @media(max-width:768px){
+  /* NAV */
+  nav{padding:12px 16px;}
+  .nav-logo-text{font-size:13px;}
+  .nav-right .nav-link{display:none;}
+  .btn-book{font-size:12px;padding:8px 14px;white-space:nowrap;}
+
+  /* WRAP */
+  .wrap{padding:0 16px;}
+
+  /* HERO */
+  .hero{padding:100px 0 52px;}
+  h1{font-size:clamp(28px,7vw,44px);}
+  .hero-sub{font-size:15px;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .btn-primary,.btn-outline{width:100%;justify-content:center;}
+
+  /* STATS BAR */
+  .stats-bar{gap:20px;padding:24px 16px;display:grid;grid-template-columns:1fr 1fr;}
+  .stat-num{font-size:22px;}
+
+  /* GRIDS */
   .problem-grid,.services-grid{grid-template-columns:1fr;}
   .calc-grid,.demos-grid{grid-template-columns:1fr;}
   .checks-grid{grid-template-columns:1fr;}
-  .stats-bar{gap:32px;}
   .footer-grid{grid-template-columns:1fr;}
-  nav{padding:14px 20px;}
-  .wrap{padding:0 20px;}
+
+  /* CALCULATOR */
+  .calc-wrap{padding:24px 16px;}
+  .result-display{position:static;}
+  .result-main-val{font-size:36px;}
+
+  /* SELF-SELL CARDS */
+  .selfsell-cards{grid-template-columns:1fr !important;}
+
+  /* DEMOS */
+  .demos-grid{gap:20px;}
+  .demo-text{padding-left:0 !important;padding-right:0 !important;}
+
+  /* QUIZ */
+  .quiz-wrap{padding:24px 16px;}
+  .quiz-q{font-size:17px;}
+
+  /* SECTIONS */
+  section{padding:52px 0;}
+  .section-title{font-size:clamp(22px,5vw,32px);}
+
+  /* FOOTER */
+  .footer-grid{grid-template-columns:1fr;gap:28px;}
+  footer{padding:36px 20px 24px;}
+  .footer-bottom{flex-direction:column;gap:8px;text-align:center;}
+}
+
+@media(max-width:480px){
+  .stats-bar{grid-template-columns:1fr 1fr;}
+  .stat-num{font-size:20px;}
+  .stat-label{font-size:11px;}
+  h1{font-size:clamp(26px,8vw,38px);}
+  .section-title{font-size:clamp(20px,6vw,28px);}
+  .calc-wrap{padding:20px 12px;}
+  .quiz-wrap{padding:20px 12px;}
 }
 </style>
 </head>
@@ -631,7 +684,7 @@ footer{background:var(--navy);padding:48px 40px 32px;color:#94a3b8;}
       <h2 style="font-size:clamp(26px,4vw,40px);font-weight:800;color:#ffffff;margin-bottom:16px;line-height:1.15;letter-spacing:-0.02em;">Did you enjoy the experience of this page?</h2>
       <p style="font-size:17px;color:#94a3b8;margin-bottom:12px;line-height:1.75;">The interactive calculator, the real-time results, the live dashboards — <strong style="color:#ffffff;">we can build something like this for your business.</strong> And much more.</p>
       <p style="font-size:15px;color:#64748b;margin-bottom:40px;line-height:1.7;">A custom interactive page, a client-facing tool, a lead qualification system, or an internal dashboard — all built specifically around your workflow and your brand.</p>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px;text-align:left;">
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px;text-align:left;" class="selfsell-cards" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px;text-align:left;">
         <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:20px;">
           <div style="font-size:13px;font-weight:700;color:#0ea5e9;margin-bottom:8px;">Interactive Tools</div>
           <div style="font-size:13px;color:#94a3b8;line-height:1.6;">Calculators, quote builders, configurators — tools your clients actually want to use.</div>
