@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-15",
+  "currency": "USD",
+  "cases": [
+    {
+      "id": "sonics-ai",
+      "name": "Sonics AI",
+      "own_business": true,
+      "type": {"en": "Meta Ads management agency (our own business)", "es": "Agencia de manejo de Meta Ads (negocio propio)"},
+      "objective": {"en": "Book free strategy calls with business owners in the USA and Latin America.", "es": "Agendar llamadas de estrategia gratis con dueños de negocio en EE. UU. y Latinoamérica."},
+      "result_label": {"en": "Bookings", "es": "Reservas"},
+      "status": "preparing",
+      "status_note": {"en": "Campaign in preparation. First results expected in January 2027.", "es": "Campaña en preparación. Primeros resultados esperados en enero de 2027."},
+      "start": "", "end": "",
+      "updated": "2026-12-15",
+      "weeks": [],
+      "screenshots": []
+    },
+    {
+      "id": "academia-ingles-rapido",
+      "name": "Academia Inglés Rápido",
+      "own_business": true,
+      "type": {"en": "Online English school (our own business)", "es": "Escuela de inglés en línea (negocio propio)"},
+      "objective": {"en": "To be defined when the campaign launches.", "es": "Por definir cuando se lance la campaña."},
+      "result_label": {"en": "Leads", "es": "Leads"},
+      "status": "preparing",
+      "status_note": {"en": "Campaign in preparation. First results expected in January 2027.", "es": "Campaña en preparación. Primeros resultados esperados en enero de 2027."},
+      "start": "", "end": "",
+      "updated": "2026-12-15",
+      "weeks": [],
+      "screenshots": []
+    }
+  ]
+}
