@@ -5,7 +5,7 @@ function put(v){try{localStorage.setItem(K,v)}catch(e){}}
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
 if(get()==="no"){fbq("consent","revoke");}
 fbq("set","autoConfig",false,ID);fbq("init",ID);fbq("track","PageView");
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href^="sms:"],a[href^="mailto:"]');if(a&&get()!=="no"){var h=a.getAttribute("href")||"",m=h.indexOf("sms:")===0?"text":h.indexOf("mailto:")===0?"email":"phone";fbq("track","Contact",{contact_method:m});}});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(a&&get()!=="no"){var h=a.getAttribute("href")||"",m="email";fbq("track","Contact",{contact_method:m});}});
 function banner(){
 if(get())return;
 var es=(document.documentElement.lang||"en").slice(0,2)==="es",root=location.pathname==="/";

@@ -289,7 +289,7 @@ def page(data, lang):
 <p class="rs-upd"><b>{e(t["updated"])}: {e(fmt_date(last, lang))}</b></p>
 <div class="rs-cta"><h2>{e(t["cta_h"])}</h2><p>{e(t["cta_p"])}</p><a class="btn" href="{t["book_href"]}">{e(t["book"])}</a></div>
 </div></section></main>
-<footer><div class="w"><p><b>Sonics AI</b> — {e(t["footer_by"])}<br><a href="tel:+17024655525">(702) 465-5525</a> • <a href="mailto:info@sonics-ai.com">info@sonics-ai.com</a></p><p>{social}</p><p><a href="{t["path"]}">{e(t["stories_link"])}</a> • {legal}</p><p>{e(t["disc"])}</p></div></footer></body></html>
+<footer><div class="w"><p><b>Sonics AI</b> — {e(t["footer_by"])}<br><a href="mailto:info@sonics-ai.com">info@sonics-ai.com</a></p><p>{social}</p><p><a href="{t["path"]}">{e(t["stories_link"])}</a> • {legal}</p><p>{e(t["disc"])}</p></div></footer></body></html>
 """
 
 
