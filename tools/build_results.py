@@ -148,6 +148,11 @@ CSS = """/* Seccion Success Stories / Casos de exito. Se carga ademas de style.c
 @media (max-width:600px){.rs-case{padding:16px}}
 """
 
+SOCIAL = [("Facebook", "https://facebook.com/sonicsaiagency"), ("Instagram", "https://instagram.com/sonicsaiagency"),
+          ("LinkedIn", "https://linkedin.com/in/jampty-roldan"), ("X", "https://x.com/sonicsaiagency"),
+          ("TikTok", "https://tiktok.com/@sonicsaiagency"), ("YouTube", "https://youtube.com/@sonicsaiagency"),
+          ("Threads", "https://threads.com/@sonicsaiagency")]
+LOGO = '<img src="/assets/logo.svg" width="32" height="32" alt="" style="vertical-align:middle;margin-right:8px">'
 HEAD_CSS_NOTE = '<link rel="stylesheet" href="/assets/results.css">'
 
 
@@ -269,13 +274,14 @@ def page(data, lang):
     jump = "".join(f'<li><a href="#{e(c["id"])}">{e(c["name"])}</a></li>' for c in data["cases"])
     cases = "".join(render_case(c, t, lang, cur) for c in data["cases"])
     how = "".join(f"<li>{e(x)}</li>" for x in t["how"])
+    social = " • ".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in SOCIAL)
     legal = " • ".join(f'<a href="{h}">{e(x)}</a>' for h, x in t["legal"])
     last = data.get("updated") or max((c.get("updated", "") for c in data["cases"]), default="")
     return f"""<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(t["title"])}</title><meta name="description" content="{e(t["desc"])}">
 <link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="es" href="{es_url}"><link rel="alternate" hreflang="x-default" href="{en_url}"><link rel="canonical" href="{url}">
-<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/style.css">{HEAD_CSS_NOTE}<script src="/assets/site.js"></script></head><body>
-<header><div class="w bar"><a class="logo" href="{t["home"]}">Sonics AI</a><nav>{nav}</nav><span class="lang">{switch}</span><a class="btn" href="{t["book_href"]}">{e(t["book"])}</a></div></header>
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/style.css">{HEAD_CSS_NOTE}<script src="/assets/site.js"></script></head><body>
+<header><div class="w bar"><a class="logo" href="{t["home"]}">{LOGO}Sonics AI</a><nav>{nav}</nav><span class="lang">{switch}</span><a class="btn" href="{t["book_href"]}">{e(t["book"])}</a></div></header>
 <main><section class="rs"><div class="w"><h1>{e(t["h1"])}</h1><p class="rs-sub">{e(t["sub"])}</p>
 <div class="rs-note"><h2>{e(t["how_h"])}</h2><ul>{how}</ul></div>
 <h2>{e(t["cases_h"])}</h2><ul class="rs-jump" aria-label="{e(t["jump"])}">{jump}</ul>
@@ -283,7 +289,7 @@ def page(data, lang):
 <p class="rs-upd"><b>{e(t["updated"])}: {e(fmt_date(last, lang))}</b></p>
 <div class="rs-cta"><h2>{e(t["cta_h"])}</h2><p>{e(t["cta_p"])}</p><a class="btn" href="{t["book_href"]}">{e(t["book"])}</a></div>
 </div></section></main>
-<footer><div class="w"><p><b>Sonics AI</b> — {e(t["footer_by"])}<br><a href="tel:+17024655525">(702) 465-5525</a> • <a href="mailto:info@sonics-ai.com">info@sonics-ai.com</a></p><p><a href="https://www.facebook.com/sonicsaiagency" target="_blank" rel="noopener">Facebook</a> • <a href="https://www.instagram.com/sonicsaiagency/" target="_blank" rel="noopener">Instagram</a> • <a href="{t["path"]}">{e(t["stories_link"])}</a> • {legal}</p><p>{e(t["disc"])}</p></div></footer></body></html>
+<footer><div class="w"><p><b>Sonics AI</b> — {e(t["footer_by"])}<br><a href="tel:+17024655525">(702) 465-5525</a> • <a href="mailto:info@sonics-ai.com">info@sonics-ai.com</a></p><p>{social}</p><p><a href="{t["path"]}">{e(t["stories_link"])}</a> • {legal}</p><p>{e(t["disc"])}</p></div></footer></body></html>
 """
 
 
