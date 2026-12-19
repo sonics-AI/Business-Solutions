@@ -1,0 +1,15 @@
+/* Formulario "revision gratis" (secciones #contact de /en/ y /es/) */
+.rf{max-width:560px;margin:22px auto 0;text-align:left}
+.rf label{display:block;font-size:.9rem;margin:12px 0 4px;color:#c9d4e6}
+.rf input[type=text],.rf input[type=email],.rf textarea{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #b9c6da;border-radius:8px;font:inherit;color:#0B1D3A;background:#fff}
+.rf textarea{min-height:92px;resize:vertical}
+.rf .rf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rf button{margin-top:16px;width:100%;cursor:pointer;border:0;font:inherit;font-weight:600}
+.rf button[disabled]{opacity:.7;cursor:wait}
+.rf-msg{margin-top:14px;padding:10px 12px;border-radius:8px;font-size:.95rem;line-height:1.5}
+.rf-msg:empty{display:none}
+.rf-msg.ok{background:#e9f7ee;color:#14532d}
+.rf-msg.err{background:#fdecec;color:#7f1d1d}
+.rf-note{font-size:.82rem;color:#c9d4e6;margin:10px 0 0;line-height:1.5}
+.rf-note a{color:#fff}
+#contact,#book{scroll-margin-top:96px}
