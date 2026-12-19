@@ -16,7 +16,7 @@ if(!f.checkValidity()){f.reportValidity();return;}
 var label=btn.textContent;btn.disabled=true;btn.textContent=T.sending;msg.className="rf-msg";msg.textContent="";
 var body={name:E["name"].value.trim(),email:E["email"].value.trim(),business:E["business"].value.trim(),website:E["website"].value.trim(),message:E["message"].value.trim(),language:lang,page_url:location.href.split("#")[0],_replyto:E["email"].value.trim(),_subject:T.subj+E["business"].value.trim(),_template:"table",_captcha:"false"};
 var u=utm();for(var k in u){body[k]=u[k];}
-var ctl=typeof AbortController==="function"?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort();},20000);
+var ctl=typeof AbortController==="function"?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort();},45000);
 fetch("https://formsubmit.co/ajax/info@sonics-ai.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
 .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
 .then(function(x){clearTimeout(tm);
