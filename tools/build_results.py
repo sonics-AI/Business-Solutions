@@ -151,7 +151,8 @@ CSS = """/* Seccion Success Stories / Casos de exito. Se carga ademas de style.c
 SOCIAL = [("Facebook", "https://facebook.com/sonicsaiagency"), ("Instagram", "https://instagram.com/sonicsaiagency"),
           ("LinkedIn", "https://linkedin.com/in/jampty-roldan"), ("X", "https://x.com/sonicsaiagency"),
           ("TikTok", "https://tiktok.com/@sonicsaiagency"), ("YouTube", "https://youtube.com/@sonicsaiagency"),
-          ("Threads", "https://threads.com/@sonicsaiagency")]
+          ("Threads", "https://threads.com/@sonicsaiagency"),
+          ("Pinterest", "https://www.pinterest.com/sonicsaiagency/")]
 LOGO = '<img src="/assets/logo.svg" width="32" height="32" alt="" style="vertical-align:middle;margin-right:8px">'
 HEAD_CSS_NOTE = '<link rel="stylesheet" href="/assets/results.css">'
 
