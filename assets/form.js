@@ -2,8 +2,8 @@
 var f=document.getElementById("review-form");if(!f)return;
 var ENDPOINT="https://sonics-ai-contact-form.young-frost-5b31.workers.dev/";
 var lang=f.getAttribute("data-lang")==="es"?"es":"en";
-var T={en:{sending:"Sending…",ok:"Thank you — we received your request and will reply by email.",err:"Something went wrong. Please email us at info@sonics-ai.com.",wait:"Please wait a second while we verify you're human, then try again."},
-es:{sending:"Enviando…",ok:"Gracias — recibimos tu solicitud y te responderemos por correo.",err:"Algo salió mal. Escríbenos a info@sonics-ai.com.",wait:"Espera un segundo mientras verificamos que eres una persona, y vuelve a intentar."}}[lang];
+var T={en:{sending:"Sending…",ok:"We received your information. Our team will contact you as soon as possible to follow up on your request.",err:"Something went wrong. Please email us at info@sonics-ai.com.",wait:"Please wait a second while we verify you're human, then try again."},
+es:{sending:"Enviando…",ok:"Recibimos su información. Nuestro equipo se pondrá en contacto con usted lo antes posible para darle seguimiento a su solicitud.",err:"Algo salió mal. Escríbenos a info@sonics-ai.com.",wait:"Espera un segundo mientras verificamos que eres una persona, y vuelve a intentar."}}[lang];
 var msg=document.getElementById("review-msg"),btn=f.querySelector('button[type="submit"]'),E=f.elements,busy=false;
 function show(t,c){msg.className="rf-msg "+c;msg.textContent=t;}
 function uid(){try{if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();}catch(x){}
