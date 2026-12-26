@@ -22,7 +22,7 @@ var tk=token();
 if(!tk){show(T.wait,"err");return;}
 busy=true;var label=btn.textContent;btn.disabled=true;btn.textContent=T.sending;msg.className="rf-msg";msg.textContent="";
 var id=uid();
-var body={name:E["name"].value.trim(),email:E["email"].value.trim(),business:E["business"].value.trim(),website:E["website"].value.trim(),message:E["message"].value.trim(),business_type:E["business_type"].value,need:E["need"].value,advertising_now:E["advertising_now"].value,budget:E["budget"].value,lang:lang,submission_id:id,turnstile_token:tk,company_website:E["company_website"].value};
+var body={name:E["name"].value.trim(),email:E["email"].value.trim(),business:E["business"].value.trim(),website:E["website"].value.trim(),facebook:E["facebook"].value.trim(),instagram:E["instagram"].value.trim(),tiktok:E["tiktok"].value.trim(),youtube:E["youtube"].value.trim(),pinterest:E["pinterest"].value.trim(),google:E["google"].value.trim(),x:E["x"].value.trim(),linkedin:E["linkedin"].value.trim(),threads:E["threads"].value.trim(),message:E["message"].value.trim(),business_type:E["business_type"].value,need:E["need"].value,advertising_now:E["advertising_now"].value,budget:E["budget"].value,lang:lang,submission_id:id,turnstile_token:tk,company_website:E["company_website"].value};
 var ctl=typeof AbortController==="function"?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort();},30000);
 fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
 .then(function(r){return r.json();})
