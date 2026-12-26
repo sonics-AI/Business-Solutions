@@ -28,7 +28,7 @@ var tk=token();
 if(!tk){show(T.wait,"err");return;}
 busy=true;var label=btn.textContent;btn.disabled=true;btn.textContent=T.sending;msg.className="rf-msg";msg.textContent="";
 var id=uid();
-var body={name:E["name"].value.trim(),business:E["business"].value.trim(),email:E["email"].value.trim(),website:E["website"].value.trim(),goal:E["goal"].value.trim(),utm_source:E["utm_source"].value,utm_medium:E["utm_medium"].value,utm_campaign:E["utm_campaign"].value,utm_content:E["utm_content"].value,utm_term:E["utm_term"].value,page_url:E["page_url"].value,lang:lang,submission_id:id,turnstile_token:tk,company_website:E["company_website"].value};
+var body={name:E["name"].value.trim(),business:E["business"].value.trim(),email:E["email"].value.trim(),website:E["website"].value.trim(),goal_seek:E["goal_seek"].value.trim(),goal_worry:E["goal_worry"].value.trim(),goal_expect:E["goal_expect"].value.trim(),utm_source:E["utm_source"].value,utm_medium:E["utm_medium"].value,utm_campaign:E["utm_campaign"].value,utm_content:E["utm_content"].value,utm_term:E["utm_term"].value,page_url:E["page_url"].value,lang:lang,submission_id:id,turnstile_token:tk,company_website:E["company_website"].value};
 var ctl=typeof AbortController==="function"?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort();},30000);
 fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
 .then(function(r){return r.json();})

@@ -14,6 +14,5 @@
 .rf-note a{color:#fff}
 #contact{scroll-margin-top:96px}
 .rf .cf-turnstile{margin-top:16px}
-.rf .rf-q{margin:6px 0 10px;padding-left:22px;color:#fff;font-size:.95rem;line-height:1.5}
-.rf .rf-q li{margin:2px 0}
-.rf textarea{min-height:170px}
+.rf textarea{min-height:76px}
+.rf .rf-intro{margin:16px 0 0;color:#fff;font-weight:600}
