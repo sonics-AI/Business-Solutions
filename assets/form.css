@@ -2,7 +2,6 @@
 .rf{max-width:560px;margin:22px auto 0;text-align:left}
 .rf label{display:block;font-size:.9rem;margin:12px 0 4px;color:#c9d4e6}
 .rf input[type=text],.rf input[type=email],.rf textarea{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #b9c6da;border-radius:8px;font:inherit;color:#0B1D3A;background:#fff}
-.rf select{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #b9c6da;border-radius:8px;font:inherit;color:#0B1D3A;background:#fff}
 .rf textarea{min-height:92px;resize:vertical}
 .rf .rf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .rf button{margin-top:16px;width:100%;cursor:pointer;border:0;font:inherit;font-weight:600}
@@ -15,8 +14,6 @@
 .rf-note a{color:#fff}
 #contact{scroll-margin-top:96px}
 .rf .cf-turnstile{margin-top:16px}
-.rf .rf-add{display:block;width:auto;margin:10px 0 0;padding:6px 0;background:none;border:0;color:#fff;text-decoration:underline;font-weight:500;cursor:pointer;text-align:left}
-.rf .rf-add[hidden]{display:none}
-.rf .rf-row{position:relative;margin-top:12px;padding:6px 14px 14px;border:1px solid #2c4a7a;border-radius:10px}
-.rf .rf-row select,.rf .rf-row input{margin:0}
-.rf .rf-x{position:absolute;top:6px;right:8px;width:auto;margin:0;padding:2px 8px;background:none;border:0;color:#c9d4e6;font-size:1.4rem;line-height:1;cursor:pointer}
+.rf .rf-q{margin:6px 0 10px;padding-left:22px;color:#fff;font-size:.95rem;line-height:1.5}
+.rf .rf-q li{margin:2px 0}
+.rf textarea{min-height:170px}
